@@ -1,0 +1,552 @@
+# Подорожі
+journey|подорож, поїздка
+trip|поїздка
+holiday|відпустка, канікули
+tourist|турист
+passport|паспорт
+visa|віза
+luggage|багаж
+suitcase|валіза
+backpack|рюкзак
+flight|рейс, політ
+departure|відправлення
+arrival|прибуття
+delay|затримка
+platform|платформа
+timetable|розклад
+single ticket|квиток в один бік
+return ticket|квиток туди й назад
+booking|бронювання
+reservation|резервування
+reception|рецепція
+guest house|гостьовий будинок
+campsite|кемпінг
+tent|намет
+sightseeing|огляд пам'яток
+souvenir|сувенір
+guide|гід, путівник
+abroad|за кордоном
+foreign|іноземний
+border|кордон
+customs|митниця
+coast|узбережжя
+view|краєвид, вид
+postcard|листівка
+arrive|прибувати
+leave|від'їжджати, залишати
+pack|пакувати
+book a room|забронювати номер
+miss|пропустити; сумувати
+catch|встигнути (на транспорт), ловити
+get on|сідати (в транспорт)
+get off|виходити (з транспорту)
+passenger|пасажир
+seat|місце, сидіння
+crowded|переповнений
+direction|напрямок
+distance|відстань
+motorway|автомагістраль
+petrol|бензин
+on foot|пішки
+# Покупки та гроші
+shopping|покупки, шопінг
+customer|покупець, клієнт
+price|ціна
+cost|коштувати; вартість
+cash|готівка
+credit card|кредитна картка
+change|решта; змінювати
+receipt|чек
+discount|знижка
+sale|розпродаж
+bill|рахунок
+coin|монета
+note|банкнота; записка
+wallet|гаманець
+purse|гаманець (жіночий)
+size|розмір
+try on|приміряти
+fit|пасувати (за розміром)
+suit|костюм; личити
+queue|черга
+basket|кошик
+trolley|візок
+bakery|пекарня
+butcher's|м'ясна крамниця
+chemist's|аптека
+department store|універмаг
+shopping centre|торговий центр
+online|онлайн, в інтернеті
+order|замовляти; замовлення
+deliver|доставляти
+delivery|доставка
+return|повертати
+spend|витрачати
+save|заощаджувати, зберігати
+borrow|позичати (у когось)
+lend|позичати (комусь)
+afford|могти собі дозволити
+bargain|вигідна покупка
+brand|бренд, марка
+quality|якість
+pound|фунт
+dollar|долар
+euro|євро
+kilo|кілограм
+pair|пара
+# Робота та професії
+company|компанія
+manager|менеджер, керівник
+colleague|колега
+employee|працівник
+employer|роботодавець
+salary|зарплата
+meeting|зустріч, нарада
+interview|співбесіда, інтерв'ю
+CV|резюме
+experience|досвід
+skill|навичка
+factory|фабрика, завод
+business|бізнес, справа
+businessman|бізнесмен
+secretary|секретар
+receptionist|адміністратор
+lawyer|юрист
+journalist|журналіст
+dentist|стоматолог
+mechanic|механік
+plumber|сантехнік
+hairdresser|перукар
+firefighter|пожежник
+soldier|солдат
+scientist|науковець
+architect|архітектор
+accountant|бухгалтер
+designer|дизайнер
+programmer|програміст
+photographer|фотограф
+musician|музикант
+actor|актор
+writer|письменник
+uniform|уніформа
+earn|заробляти
+retire|виходити на пенсію
+part-time|неповний робочий день
+full-time|повний робочий день
+staff|персонал
+contract|контракт, договір
+task|завдання
+project|проєкт
+deadline|кінцевий термін
+email|електронний лист
+printer|принтер
+unemployed|безробітний
+# Здоров'я та тіло
+health|здоров'я
+illness|хвороба
+disease|захворювання
+flu|грип
+cough|кашель
+sore throat|біль у горлі
+temperature|температура
+pill|пігулка
+tablet|таблетка; планшет
+prescription|рецепт (лікаря)
+appointment|запис на прийом
+patient|пацієнт
+ambulance|швидка допомога
+emergency|надзвичайна ситуація
+injury|травма
+injured|поранений, травмований
+broken|зламаний
+blood|кров
+bone|кістка
+skin|шкіра
+shoulder|плече
+knee|коліно
+elbow|лікоть
+toe|палець ноги
+throat|горло
+lungs|легені
+brain|мозок
+diet|дієта, раціон
+exercise|фізичні вправи
+overweight|із зайвою вагою
+sleepy|сонний
+stress|стрес
+rest|відпочинок; відпочивати
+recover|одужувати
+dizzy|запаморочений
+sneeze|чхати
+allergy|алергія
+vitamin|вітамін
+check-up|медогляд
+operation|операція
+feel|почуватися
+well|добре; здоровий
+# Почуття та характер
+feeling|почуття
+emotion|емоція
+afraid|наляканий
+scared|наляканий
+worried|стурбований
+nervous|нервовий
+excited|схвильований (радісно)
+surprised|здивований
+bored|знуджений
+upset|засмучений
+lonely|самотній
+proud|гордий
+jealous|ревнивий, заздрісний
+embarrassed|збентежений
+relaxed|розслаблений
+calm|спокійний
+glad|радий
+pleased|задоволений
+fear|страх
+hate|ненавидіти
+hope|надіятися; надія
+mood|настрій
+character|характер
+personality|особистість
+polite|ввічливий
+rude|грубий
+honest|чесний
+shy|сором'язливий
+lazy|лінивий
+clever|розумний
+smart|кмітливий
+stupid|дурний
+brave|хоробрий
+generous|щедрий
+selfish|егоїстичний
+careful|обережний
+careless|недбалий
+serious|серйозний
+cheerful|життєрадісний
+hard-working|працьовитий
+helpful|готовий допомогти, корисний
+crazy|божевільний
+strange|дивний
+lucky|щасливий (везучий)
+unhappy|нещасний
+# Хобі та спорт
+hobby|хобі
+free time|вільний час
+sport|спорт
+football|футбол
+basketball|баскетбол
+tennis|теніс
+volleyball|волейбол
+swimming|плавання
+skiing|катання на лижах
+cycling|їзда на велосипеді
+running|біг
+gym|спортзал
+team|команда
+player|гравець
+match|матч
+game|гра
+win|перемагати
+lose|програвати, губити
+score|рахунок; забивати
+goal|гол; мета
+coach|тренер
+competition|змагання
+champion|чемпіон
+race|перегони
+ball|м'яч
+stadium|стадіон
+fan|вболівальник
+practise|тренуватися, практикувати
+painting|живопис, малювання
+drawing|малюнок
+photography|фотографія
+cooking|кулінарія
+gardening|садівництво
+fishing|риболовля
+camping|відпочинок у наметах
+chess|шахи
+cards|карти (гра)
+guitar|гітара
+piano|піаніно
+violin|скрипка
+band|гурт
+concert|концерт
+music|музика
+song|пісня
+film|фільм
+collect|колекціонувати
+join|приєднуватися
+relax|відпочивати, розслаблятися
+enjoy|насолоджуватися
+# Технології та медіа
+internet|інтернет
+website|вебсайт
+app|застосунок
+laptop|ноутбук
+mobile phone|мобільний телефон
+smartphone|смартфон
+screen|екран
+keyboard|клавіатура
+password|пароль
+message|повідомлення
+text|текст; писати повідомлення
+download|завантажувати
+upload|вивантажувати
+search|шукати; пошук
+click|клацати
+file|файл
+video|відео
+social media|соцмережі
+post|допис; публікувати
+share|ділитися
+chat|чат; спілкуватися
+battery|батарея, акумулятор
+charger|зарядний пристрій
+headphones|навушники
+speaker|динамік; доповідач
+programme|програма (телевізійна)
+channel|канал
+news|новини
+magazine|журнал
+advert|реклама
+article|стаття
+blog|блог
+print|друкувати
+delete|видаляти
+account|обліковий запис; рахунок
+user|користувач
+technology|технологія
+machine|машина, механізм
+robot|робот
+turn on|вмикати
+turn off|вимикати
+# Освіта
+education|освіта
+university|університет
+college|коледж
+course|курс
+subject|предмет
+science|наука
+geography|географія
+physics|фізика
+chemistry|хімія
+biology|біологія
+art|мистецтво
+literature|література
+language|мова
+grammar|граматика
+vocabulary|словниковий запас
+mistake|помилка
+mark|оцінка
+grade|оцінка; клас
+degree|ступінь (освітній); градус
+term|семестр, чверть
+classroom|клас (приміщення)
+pass|складати (іспит)
+fail|провалювати
+revise|повторювати (матеріал)
+explain|пояснювати
+remember|пам'ятати
+forget|забувати
+spell|писати по літерах
+translate|перекладати
+practice|практика
+example|приклад
+break|перерва; ламати
+diploma|диплом
+lecture|лекція
+# Природа та довкілля
+nature|природа
+environment|довкілля
+plant|рослина; садити
+leaf|листок
+field|поле
+hill|пагорб
+valley|долина
+desert|пустеля
+jungle|джунглі
+ocean|океан
+wave|хвиля
+sand|пісок
+rock|скеля, камінь
+stone|камінь
+ice|лід
+fog|туман
+storm|шторм, буря
+thunder|грім
+lightning|блискавка
+sunshine|сонячне світло
+rainbow|веселка
+air|повітря
+pollution|забруднення
+rubbish|сміття
+recycle|переробляти
+planet|планета
+space|космос; простір
+wildlife|дика природа
+dangerous|небезпечний
+wet|мокрий
+dry|сухий
+freezing|морозний
+heat|спека, тепло
+climate|клімат
+cave|печера
+waterfall|водоспад
+season|пора року
+flood|повінь
+# Дім та хатні справи
+housework|хатня робота
+tidy|прибирати; охайний
+wash up|мити посуд
+dishes|посуд
+iron|прасувати; праска
+vacuum|пилососити
+make the bed|застеляти ліжко
+laundry|прання
+rent|орендувати; оренда
+neighbour|сусід
+neighbourhood|район
+furniture|меблі
+armchair|крісло
+curtain|штора
+ceiling|стеля
+heating|опалення
+light bulb|лампочка
+dishwasher|посудомийка
+washing machine|пральна машина
+microwave|мікрохвильовка
+oven|духовка
+kettle|чайник
+pan|сковорода, каструля
+rubbish bin|смітник
+gate|ворота, хвіртка
+fence|паркан
+lock|замок; замикати
+move house|переїжджати
+upstairs|нагорі
+downstairs|унизу
+apartment|квартира
+comfortable|зручний
+modern|сучасний
+repair|ремонтувати
+# Кулінарія
+recipe|рецепт (страви)
+ingredient|інгредієнт
+boil|варити
+fry|смажити
+bake|пекти
+cut|різати
+mix|змішувати
+taste|смак; куштувати
+flour|борошно
+beef|яловичина
+pork|свинина
+lamb|баранина
+seafood|морепродукти
+garlic|часник
+mushroom|гриб
+bean|квасоля, біб
+pea|горох
+nut|горіх
+pie|пиріг
+dessert|десерт
+snack|перекуска
+fast food|фастфуд
+vegetarian|вегетаріанець
+spicy|гострий
+salty|солоний
+sour|кислий
+bitter|гіркий
+fresh|свіжий
+raw|сирий
+tasty|смачний
+slice|скибочка
+tip|чайові; порада
+# Дієслова
+become|ставати
+begin|починати
+believe|вірити
+bring|приносити
+build|будувати
+carry|нести
+choose|обирати
+climb|лізти, підійматися
+cross|переходити
+decide|вирішувати
+die|помирати
+drive|керувати (авто)
+fall|падати
+fly|літати
+follow|слідувати
+grow|рости
+hang|вішати
+hold|тримати
+hurry|поспішати
+invite|запрошувати
+keep|зберігати, тримати
+kill|вбивати
+kiss|цілувати
+knock|стукати
+lie|лежати; брехати
+meet|зустрічати
+move|рухати(ся)
+offer|пропонувати
+plan|планувати
+send|надсилати
+show|показувати
+shout|кричати
+steal|красти
+throw|кидати
+touch|торкатися
+turn|повертати
+use|використовувати
+worry|хвилюватися
+check|перевіряти
+fix|лагодити
+happen|траплятися
+wonder|цікавитися, дивуватися
+guess|здогадуватися
+mean|означати
+seem|здаватися
+forgive|пробачати
+hide|ховати(ся)
+push|штовхати
+pull|тягнути
+# Прислівники та слова-зв'язки
+already|вже
+yet|ще (не); вже (у питанні)
+still|досі, все ще
+just|щойно, просто
+ever|колись
+recently|нещодавно
+probably|ймовірно
+perhaps|можливо
+quickly|швидко
+slowly|повільно
+carefully|обережно
+suddenly|раптом
+finally|нарешті
+together|разом
+alone|сам, на самоті
+everywhere|скрізь
+somewhere|десь
+nowhere|ніде
+anywhere|будь-де
+because|тому що
+so|тому, отже
+if|якщо
+until|доки, до
+while|поки, тоді як
+during|під час
+since|з (часу); оскільки
+ago|тому (про час)
+enough|достатньо
+too|занадто; також
+quite|досить
+really|справді
+almost|майже
+instead|замість
+else|ще, інший
+even|навіть

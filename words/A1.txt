@@ -1,0 +1,629 @@
+# Привітання та базові фрази
+hello|привіт
+hi|привіт
+goodbye|до побачення
+bye|бувай
+good morning|доброго ранку
+good afternoon|добрий день
+good evening|добрий вечір
+good night|на добраніч
+please|будь ласка
+thank you|дякую
+thanks|дякую
+sorry|вибачте, перепрошую
+excuse me|перепрошую
+yes|так
+no|ні
+okay|гаразд, добре
+welcome|ласкаво просимо
+nice to meet you|приємно познайомитися
+how are you|як справи
+fine|добре, гаразд
+see you|побачимося
+of course|звичайно
+maybe|можливо
+here|тут
+there|там
+now|зараз
+again|знову
+very|дуже
+also|також
+and|і, та
+but|але
+or|або
+with|з
+without|без
+# Сім'я та люди
+family|сім'я, родина
+mother|мати, мама
+father|батько, тато
+mum|мама
+dad|тато
+parents|батьки
+brother|брат
+sister|сестра
+son|син
+daughter|донька, дочка
+husband|чоловік (у шлюбі)
+wife|дружина
+grandmother|бабуся
+grandfather|дідусь
+grandparents|бабуся й дідусь
+uncle|дядько
+aunt|тітка
+cousin|двоюрідний брат, двоюрідна сестра
+baby|немовля, малюк
+child|дитина
+children|діти
+boy|хлопчик
+girl|дівчинка
+man|чоловік
+woman|жінка
+people|люди
+person|людина, особа
+friend|друг, подруга
+best friend|найкращий друг
+boyfriend|хлопець
+girlfriend|дівчина
+name|ім'я
+surname|прізвище
+age|вік
+birthday|день народження
+teenager|підліток
+adult|дорослий
+twin|близнюк
+guest|гість
+Mr|пан
+Mrs|пані
+# Тіло та здоров'я
+body|тіло
+head|голова
+face|обличчя
+eye|око
+ear|вухо
+nose|ніс
+mouth|рот
+tooth|зуб
+teeth|зуби
+hair|волосся
+neck|шия
+arm|рука (від плеча)
+hand|рука (кисть), долоня
+finger|палець
+leg|нога
+foot|стопа, нога
+back|спина
+stomach|живіт, шлунок
+heart|серце
+ill|хворий
+sick|хворий
+a cold|застуда
+headache|головний біль
+toothache|зубний біль
+fever|температура, жар
+pain|біль
+hurt|боліти
+doctor|лікар
+nurse|медсестра
+hospital|лікарня
+medicine|ліки
+tired|втомлений
+healthy|здоровий
+# Їжа та напої
+food|їжа
+water|вода
+milk|молоко
+bread|хліб
+butter|масло (вершкове)
+cheese|сир
+egg|яйце
+meat|м'ясо
+chicken|курка, курятина
+fish|риба
+rice|рис
+pasta|макарони, паста
+soup|суп
+salad|салат
+sandwich|сендвіч, бутерброд
+pizza|піца
+potato|картопля
+tomato|помідор
+carrot|морква
+onion|цибуля
+cucumber|огірок
+cabbage|капуста
+vegetable|овоч
+fruit|фрукт, фрукти
+apple|яблуко
+banana|банан
+orange|апельсин
+lemon|лимон
+pear|груша
+grape|виноград
+strawberry|полуниця
+cherry|вишня, черешня
+cake|торт, тістечко
+biscuit|печиво
+chocolate|шоколад
+ice cream|морозиво
+sugar|цукор
+salt|сіль
+pepper|перець
+honey|мед
+jam|варення, джем
+sausage|ковбаса, сосиска
+porridge|каша
+oil|олія
+yoghurt|йогурт
+coffee|кава
+tea|чай
+juice|сік
+breakfast|сніданок
+lunch|обід
+dinner|вечеря
+meal|прийом їжі, страва
+hungry|голодний
+thirsty|спраглий
+delicious|смачний
+sweet|солодкий
+cup|чашка
+glass|склянка; скло
+plate|тарілка
+bowl|миска
+knife|ніж
+fork|виделка
+spoon|ложка
+restaurant|ресторан
+café|кафе
+menu|меню
+# Дім та речі
+house|будинок
+home|дім, домівка
+flat|квартира
+room|кімната
+kitchen|кухня
+bedroom|спальня
+bathroom|ванна кімната
+living room|вітальня
+toilet|туалет
+garden|сад
+door|двері
+window|вікно
+wall|стіна
+floor|підлога; поверх
+stairs|сходи
+roof|дах
+table|стіл
+chair|стілець
+sofa|диван
+bed|ліжко
+desk|письмовий стіл, парта
+lamp|лампа
+shelf|полиця
+cupboard|шафа (кухонна)
+wardrobe|шафа для одягу
+mirror|дзеркало
+picture|картина, малюнок
+clock|годинник (настінний)
+key|ключ
+box|коробка
+bag|сумка
+bottle|пляшка
+fridge|холодильник
+cooker|плита
+sink|раковина
+shower|душ
+bath|ванна
+towel|рушник
+soap|мило
+toothbrush|зубна щітка
+computer|комп'ютер
+phone|телефон
+television|телевізор
+radio|радіо
+camera|фотоапарат, камера
+photo|фото
+book|книга
+newspaper|газета
+letter|лист; літера
+umbrella|парасолька
+pillow|подушка
+blanket|ковдра
+carpet|килим
+garage|гараж
+balcony|балкон
+toy|іграшка
+# Одяг та кольори
+clothes|одяг
+shirt|сорочка
+T-shirt|футболка
+dress|сукня
+skirt|спідниця
+trousers|штани
+jeans|джинси
+jacket|куртка, піджак
+coat|пальто
+sweater|светр
+shoes|взуття, туфлі
+boots|черевики, чоботи
+trainers|кросівки
+socks|шкарпетки
+hat|капелюх
+cap|кепка
+scarf|шарф
+gloves|рукавички
+shorts|шорти
+pyjamas|піжама
+belt|ремінь, пасок
+watch|годинник (наручний)
+glasses|окуляри
+pocket|кишеня
+colour|колір
+red|червоний
+blue|синій
+light blue|блакитний
+green|зелений
+yellow|жовтий
+black|чорний
+white|білий
+brown|коричневий
+grey|сірий
+pink|рожевий
+purple|фіолетовий
+dark|темний
+light|світлий; світло
+wear|носити (одяг)
+put on|одягати
+# Тварини
+animal|тварина
+dog|собака
+cat|кіт
+bird|птах
+horse|кінь
+cow|корова
+pig|свиня
+sheep|вівця
+goat|коза
+hen|курка (птах)
+duck|качка
+rabbit|кролик
+mouse|миша
+lion|лев
+tiger|тигр
+bear|ведмідь
+wolf|вовк
+fox|лисиця
+elephant|слон
+monkey|мавпа
+giraffe|жираф
+snake|змія
+frog|жаба
+bee|бджола
+butterfly|метелик
+spider|павук
+insect|комаха
+pet|домашній улюбленець
+zoo|зоопарк
+farm|ферма
+tail|хвіст
+squirrel|білка
+hedgehog|їжак
+owl|сова
+dolphin|дельфін
+shark|акула
+# Місто та транспорт
+city|місто
+town|містечко
+village|село
+street|вулиця
+road|дорога
+square|площа
+park|парк
+shop|магазин
+supermarket|супермаркет
+market|ринок
+bank|банк
+post office|пошта
+pharmacy|аптека
+station|станція, вокзал
+bus stop|автобусна зупинка
+airport|аеропорт
+hotel|готель
+museum|музей
+cinema|кінотеатр
+theatre|театр
+church|церква
+library|бібліотека
+bridge|міст
+building|будівля
+car|автомобіль, машина
+bus|автобус
+train|потяг
+plane|літак
+bike|велосипед
+taxi|таксі
+boat|човен
+ship|корабель
+underground|метро
+ticket|квиток
+map|мапа, карта
+left|ліворуч; лівий
+right|праворуч; правий
+straight on|прямо
+near|поруч, біля
+far|далеко
+corner|ріг, кут
+traffic light|світлофор
+# Час і календар
+time|час
+day|день
+night|ніч
+morning|ранок
+afternoon|день (після обіду)
+evening|вечір
+week|тиждень
+weekend|вихідні
+month|місяць
+year|рік
+today|сьогодні
+tomorrow|завтра
+yesterday|учора
+hour|година
+minute|хвилина
+second|секунда
+o'clock|рівно (про годину)
+early|рано
+late|пізно
+soon|скоро
+always|завжди
+usually|зазвичай
+often|часто
+sometimes|іноді
+never|ніколи
+Monday|понеділок
+Tuesday|вівторок
+Wednesday|середа
+Thursday|четвер
+Friday|п'ятниця
+Saturday|субота
+Sunday|неділя
+January|січень
+February|лютий
+March|березень
+April|квітень
+May|травень
+June|червень
+July|липень
+August|серпень
+September|вересень
+October|жовтень
+November|листопад
+December|грудень
+spring|весна
+summer|літо
+autumn|осінь
+winter|зима
+calendar|календар
+date|дата
+# Числа та кількість
+zero|нуль
+one|один
+two|два
+three|три
+four|чотири
+five|п'ять
+six|шість
+seven|сім
+eight|вісім
+nine|дев'ять
+ten|десять
+eleven|одинадцять
+twelve|дванадцять
+thirteen|тринадцять
+fifteen|п'ятнадцять
+twenty|двадцять
+thirty|тридцять
+forty|сорок
+fifty|п'ятдесят
+hundred|сто
+thousand|тисяча
+million|мільйон
+first|перший
+third|третій
+half|половина
+number|число, номер
+many|багато (зліченних)
+much|багато (незліченних)
+few|мало, кілька
+all|всі, усе
+every|кожен
+# Школа та професії
+school|школа
+teacher|вчитель
+student|студент, учень
+pupil|учень
+class|клас, урок
+lesson|урок
+homework|домашнє завдання
+exam|іспит
+test|тест, контрольна
+question|питання
+answer|відповідь
+pen|ручка
+pencil|олівець
+notebook|зошит
+rubber|гумка
+ruler|лінійка
+dictionary|словник
+English|англійська мова
+maths|математика
+history|історія
+word|слово
+sentence|речення
+page|сторінка
+job|робота, посада
+work|робота; працювати
+office|офіс
+boss|начальник
+worker|працівник
+driver|водій
+cook|кухар; готувати
+police officer|поліцейський
+farmer|фермер
+shop assistant|продавець
+waiter|офіціант
+engineer|інженер
+pilot|пілот
+artist|художник
+singer|співак
+money|гроші
+# Базові дієслова
+be|бути
+have|мати
+do|робити
+go|йти, їхати
+come|приходити
+get|отримувати
+make|робити, виготовляти
+see|бачити
+look|дивитися
+hear|чути
+listen|слухати
+say|сказати, казати
+speak|говорити
+talk|розмовляти
+tell|розповідати
+ask|питати
+read|читати
+write|писати
+eat|їсти
+drink|пити
+sleep|спати
+wake up|прокидатися
+get up|вставати
+wash|мити
+walk|ходити пішки
+run|бігати
+swim|плавати
+jump|стрибати
+sit|сидіти
+stand|стояти
+open|відчиняти
+close|зачиняти
+like|подобатися
+love|любити
+want|хотіти
+need|потребувати
+know|знати
+think|думати
+understand|розуміти
+learn|вчити, вивчати
+study|навчатися
+teach|навчати, викладати
+play|грати
+sing|співати
+dance|танцювати
+draw|малювати
+buy|купувати
+sell|продавати
+pay|платити
+give|давати
+take|брати
+put|класти
+find|знаходити
+help|допомагати
+live|жити
+start|починати
+finish|закінчувати
+stop|зупиняти(ся)
+wait|чекати
+call|дзвонити, кликати
+can|могти, вміти
+try|намагатися
+cry|плакати
+smile|посміхатися
+laugh|сміятися
+travel|подорожувати
+visit|відвідувати
+# Базові прикметники
+big|великий
+small|маленький
+little|маленький; трохи
+tall|високий (зріст)
+short|низький, короткий
+long|довгий
+old|старий
+young|молодий
+new|новий
+good|добрий, хороший
+bad|поганий
+beautiful|красивий
+pretty|гарний
+ugly|негарний
+happy|щасливий
+sad|сумний
+hot|гарячий, спекотний
+cold|холодний
+warm|теплий
+cool|прохолодний; класний
+fast|швидкий
+slow|повільний
+easy|легкий
+difficult|складний
+cheap|дешевий
+expensive|дорогий
+clean|чистий
+dirty|брудний
+rich|багатий
+poor|бідний
+full|повний
+empty|порожній
+quiet|тихий
+loud|гучний
+busy|зайнятий
+free|вільний; безкоштовний
+favourite|улюблений
+nice|приємний, гарний
+great|чудовий
+interesting|цікавий
+boring|нудний
+funny|смішний
+kind|добрий
+friendly|дружній
+correct|правильний
+wrong|неправильний
+same|однаковий, той самий
+different|різний, інший
+heavy|важкий (вагою)
+fat|товстий
+thin|тонкий, худий
+strong|сильний
+weak|слабкий
+angry|сердитий
+# Погода та природа
+weather|погода
+sun|сонце
+sunny|сонячний
+rain|дощ
+rainy|дощовий
+snow|сніг
+wind|вітер
+windy|вітряний
+cloud|хмара
+cloudy|хмарний
+sky|небо
+star|зірка
+moon|місяць (на небі)
+sea|море
+river|річка
+lake|озеро
+mountain|гора
+forest|ліс
+tree|дерево
+flower|квітка
+grass|трава
+beach|пляж
+island|острів
+fire|вогонь
+world|світ
+country|країна

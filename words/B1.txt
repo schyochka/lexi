@@ -1,0 +1,520 @@
+# Стосунки та суспільство
+relationship|стосунки
+partner|партнер
+marriage|шлюб
+wedding|весілля
+divorce|розлучення
+engaged|заручений
+married|одружений
+single|неодружений; одиночний
+couple|пара
+relative|родич
+generation|покоління
+childhood|дитинство
+community|громада, спільнота
+society|суспільство
+population|населення
+citizen|громадянин
+culture|культура
+tradition|традиція
+custom|звичай
+religion|релігія
+celebrate|святкувати
+celebration|святкування
+argue|сперечатися
+argument|суперечка
+apologize|вибачатися
+trust|довіра; довіряти
+respect|повага; поважати
+support|підтримувати; підтримка
+friendship|дружба
+go on a date|піти на побачення
+fall in love|закохатися
+get on with|ладнати з
+break up|розійтися
+introduce|представляти, знайомити
+behaviour|поведінка
+gossip|плітки
+volunteer|волонтер
+charity|благодійність
+elderly|літній
+youth|молодь
+# Робота та кар'єра
+career|кар'єра
+profession|професія
+position|посада, позиція
+promotion|підвищення
+apply|подавати заявку
+application|заява, заявка
+candidate|кандидат
+qualification|кваліфікація
+training|навчання, тренінг
+responsibility|відповідальність
+responsible|відповідальний
+duty|обов'язок
+workplace|робоче місце
+department|відділ
+director|директор
+assistant|помічник
+client|клієнт
+customer service|обслуговування клієнтів
+industry|промисловість, галузь
+organization|організація
+schedule|розклад, графік
+overtime|понаднормова робота
+income|дохід
+pension|пенсія
+hire|наймати
+employ|наймати на роботу
+be fired|бути звільненим
+resign|звільнятися (за власним бажанням)
+achieve|досягати
+achievement|досягнення
+succeed|досягати успіху
+success|успіх
+manage|керувати; впоратися
+report|звіт; повідомляти
+presentation|презентація
+conference|конференція
+aim|мета; прагнути
+opportunity|можливість
+challenge|виклик
+ambition|амбіція
+experienced|досвідчений
+# Навчання
+knowledge|знання
+learner|той, хто навчається
+research|дослідження
+graduate|випускник; закінчити ВНЗ
+scholarship|стипендія
+tuition|плата за навчання
+essay|есе, твір
+assignment|завдання
+certificate|сертифікат
+improve|покращувати
+progress|прогрес
+develop|розвивати
+concentrate|зосереджуватися
+memorize|запам'ятовувати
+pronounce|вимовляти
+pronunciation|вимова
+fluent|вільний (про мову)
+native speaker|носій мови
+attend|відвідувати
+absent|відсутній
+discipline|дисципліна
+principal|директор школи
+professor|професор
+semester|семестр
+textbook|підручник
+summary|підсумок, конспект
+topic|тема
+paragraph|абзац
+definition|визначення
+compare|порівнювати
+describe|описувати
+discuss|обговорювати
+discussion|обговорення
+# Подорожі та культура
+accommodation|житло, проживання
+destination|пункт призначення
+itinerary|маршрут
+landscape|ландшафт, пейзаж
+scenery|краєвид
+tour|тур, екскурсія
+excursion|екскурсія
+local|місцевий
+resort|курорт
+cruise|круїз
+adventure|пригода
+explore|досліджувати
+discover|відкривати
+heritage|спадщина
+monument|пам'ятник
+palace|палац
+castle|замок (споруда)
+ancient|стародавній
+historic|історичний
+exhibition|виставка
+gallery|галерея
+festival|фестиваль
+audience|глядачі, аудиторія
+performance|виступ, вистава
+stage|сцена; етап
+traveller|мандрівник
+jet lag|втома після перельоту
+check in|реєструватися
+check out|виписуватися
+cancel|скасовувати
+board|сідати на борт; дошка
+overseas|за кордоном
+foreigner|іноземець
+currency|валюта
+exchange|обмін; обмінювати
+# Медіа та комунікація
+media|медіа, ЗМІ
+journalism|журналістика
+headline|заголовок
+broadcast|трансляція; транслювати
+reporter|репортер
+documentary|документальний фільм
+series|серіал, серія
+episode|епізод, серія
+announce|оголошувати
+announcement|оголошення
+advertisement|реклама, оголошення
+publish|публікувати
+editor|редактор
+press|преса; натискати
+communication|спілкування, комунікація
+communicate|спілкуватися
+conversation|розмова
+opinion|думка
+mention|згадувати
+inform|інформувати
+information|інформація
+contact|контакт; зв'язуватися
+reply|відповідати; відповідь
+respond|реагувати, відповідати
+comment|коментар
+review|огляд, рецензія
+celebrity|знаменитість
+fame|слава
+famous|відомий
+rumour|чутка
+source|джерело
+podcast|подкаст
+influencer|інфлюенсер
+subscribe|підписуватися
+viral|вірусний
+# Довкілля
+environmental|екологічний
+global warming|глобальне потепління
+climate change|зміна клімату
+greenhouse|теплиця
+carbon|вуглець
+energy|енергія
+solar|сонячний
+renewable|відновлюваний
+fuel|паливо
+waste|відходи; марнувати
+plastic|пластик
+protect|захищати
+protection|захист
+destroy|руйнувати
+damage|шкода; пошкоджувати
+endangered|зникаючий (вид)
+species|вид (біологічний)
+extinct|вимерлий
+habitat|середовище існування
+natural|природний
+resource|ресурс
+reduce|зменшувати
+reuse|використовувати повторно
+drought|посуха
+earthquake|землетрус
+volcano|вулкан
+disaster|катастрофа
+survive|виживати
+oxygen|кисень
+coal|вугілля
+organic|органічний
+# Здоров'я та спосіб життя
+lifestyle|спосіб життя
+habit|звичка
+balanced|збалансований
+nutrition|харчування
+calorie|калорія
+protein|білок
+avoid|уникати
+prevent|запобігати
+treatment|лікування
+treat|лікувати; пригощати
+cure|виліковувати; ліки
+symptom|симптом
+infection|інфекція
+virus|вірус
+surgeon|хірург
+surgery|хірургія, операція
+mental|психічний, розумовий
+physical|фізичний
+anxiety|тривожність
+depression|депресія
+addiction|залежність
+smoke|курити; дим
+alcohol|алкоголь
+weight|вага
+lose weight|схуднути
+painful|болючий
+relief|полегшення
+pregnant|вагітна
+stressed|у стресі
+# Гроші та економіка
+economy|економіка
+economic|економічний
+budget|бюджет
+loan|позика, кредит
+debt|борг
+tax|податок
+profit|прибуток
+investment|інвестиція
+invest|інвестувати
+bank account|банківський рахунок
+savings|заощадження
+wealth|багатство
+wealthy|заможний
+poverty|бідність
+increase|збільшувати; зростання
+decrease|зменшувати; зменшення
+expense|витрата
+value|цінність; вартість
+valuable|цінний
+worth|вартий
+owe|бути винним (гроші)
+financial|фінансовий
+trade|торгівля
+export|експорт
+import|імпорт
+product|продукт, товар
+produce|виробляти
+production|виробництво
+consumer|споживач
+# Наука та технології
+scientific|науковий
+experiment|експеримент
+laboratory|лабораторія
+invent|винаходити
+invention|винахід
+inventor|винахідник
+discovery|відкриття
+device|пристрій
+equipment|обладнання
+digital|цифровий
+software|програмне забезпечення
+hardware|апаратне забезпечення
+data|дані
+network|мережа
+connection|з'єднання
+wireless|бездротовий
+electricity|електрика
+electric|електричний
+engine|двигун
+tool|інструмент
+method|метод
+theory|теорія
+prove|доводити
+calculate|обчислювати
+measure|вимірювати
+artificial|штучний
+artificial intelligence|штучний інтелект
+virtual|віртуальний
+update|оновлення; оновлювати
+install|встановлювати
+security|безпека
+# Злочин і закон
+crime|злочин
+criminal|злочинець
+law|закон
+illegal|незаконний
+legal|законний
+police|поліція
+arrest|заарештовувати
+prison|в'язниця
+court|суд
+judge|суддя
+thief|злодій
+robbery|пограбування
+rob|грабувати
+murder|убивство
+victim|жертва
+witness|свідок
+guilty|винний
+innocent|невинний
+punishment|покарання
+punish|карати
+a fine|штраф
+investigate|розслідувати
+suspect|підозрюваний; підозрювати
+rule|правило
+allow|дозволяти
+forbid|забороняти
+warn|попереджати
+warning|попередження
+safety|безпека (фізична)
+violence|насильство
+# Думки та почуття
+belief|переконання, віра
+doubt|сумнів; сумніватися
+point of view|точка зору
+agree|погоджуватися
+disagree|не погоджуватися
+consider|розглядати, вважати
+suppose|припускати
+expect|очікувати
+imagine|уявляти
+realize|усвідомлювати
+recognize|впізнавати; визнавати
+prefer|віддавати перевагу
+appreciate|цінувати
+admire|захоплюватися
+annoyed|роздратований
+disappointed|розчарований
+frightened|наляканий
+satisfied|задоволений
+grateful|вдячний
+confident|впевнений
+anxious|стривожений
+curious|допитливий
+enthusiastic|сповнений ентузіазму
+optimistic|оптимістичний
+pessimistic|песимістичний
+sensitive|чутливий
+reasonable|розсудливий
+reliable|надійний
+emotional|емоційний
+attractive|привабливий
+impression|враження
+impress|вражати
+regret|шкодувати; жаль
+complain|скаржитися
+# Дієслова
+accept|приймати
+add|додавати
+appear|з'являтися
+disappear|зникати
+arrange|влаштовувати, домовлятися
+compete|змагатися
+contain|містити
+continue|продовжувати
+create|створювати
+deal with|мати справу з
+depend|залежати
+deserve|заслуговувати
+encourage|заохочувати
+exist|існувати
+fill|наповнювати
+include|включати
+involve|залучати
+lead|вести, очолювати
+notice|помічати
+obey|слухатися
+own|володіти; власний
+promise|обіцяти
+provide|забезпечувати
+reach|досягати, діставати
+refuse|відмовлятися
+remind|нагадувати
+replace|замінювати
+require|вимагати
+rescue|рятувати
+solve|розв'язувати
+suggest|пропонувати
+supply|постачати
+surround|оточувати
+wish|бажати
+admit|визнавати
+behave|поводитися
+belong|належати
+complete|завершувати; повний
+pretend|прикидатися
+# Абстрактні іменники
+advantage|перевага
+disadvantage|недолік
+advice|порада
+benefit|користь
+cause|причина; спричиняти
+effect|ефект, вплив
+result|результат
+reason|причина
+purpose|мета, призначення
+situation|ситуація
+condition|умова, стан
+solution|розв'язання (проблеми)
+issue|питання, проблема
+decision|рішення
+choice|вибір
+chance|шанс
+risk|ризик
+danger|небезпека
+freedom|свобода
+peace|мир, спокій
+war|війна
+truth|правда
+power|сила, влада
+influence|вплив
+quantity|кількість
+amount|кількість, сума
+average|середній; середнє
+percent|відсоток
+majority|більшість
+minority|меншість
+detail|деталь
+fact|факт
+process|процес
+period|період
+event|подія
+future|майбутнє
+past|минуле
+memory|пам'ять, спогад
+feature|риса, особливість
+# Прикметники
+available|доступний
+basic|базовий
+certain|певний, впевнений
+common|поширений, спільний
+current|поточний
+entire|цілий, весь
+exact|точний
+extra|додатковий
+familiar|знайомий
+general|загальний
+huge|величезний
+ideal|ідеальний
+independent|незалежний
+main|головний
+necessary|необхідний
+normal|звичайний, нормальний
+official|офіційний
+original|оригінальний
+particular|особливий, конкретний
+permanent|постійний
+personal|особистий
+possible|можливий
+impossible|неможливий
+private|приватний
+public|публічний, громадський
+rare|рідкісний
+regular|регулярний
+similar|схожий
+simple|простий
+specific|конкретний
+suitable|придатний, відповідний
+temporary|тимчасовий
+typical|типовий
+unusual|незвичайний
+various|різноманітний
+whole|цілий
+ordinary|звичайний
+# Слова-зв'язки
+although|хоча
+however|однак
+therefore|тому, отже
+otherwise|інакше
+unless|якщо не
+whether|чи
+despite|незважаючи на
+in spite of|попри
+instead of|замість (чогось)
+as well as|а також
+apart from|окрім
+according to|згідно з
+due to|через, завдяки
+moreover|крім того
+meanwhile|тим часом
+eventually|зрештою
+actually|насправді
+especially|особливо
+nearly|майже
+rather|досить; радше
+in fact|насправді, фактично
+on the other hand|з іншого боку

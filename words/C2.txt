@@ -1,0 +1,505 @@
+# Характер і темперамент
+affable|привітний
+altruistic|альтруїстичний
+audacious|зухвалий, сміливий
+belligerent|войовничий
+boorish|неотесаний
+cantankerous|сварливий
+capricious|примхливий
+churlish|грубий, непривітний
+complacent|самовдоволений
+conceited|пихатий
+contrite|розкаяний
+cynical|цинічний
+diffident|несміливий
+dogmatic|догматичний
+duplicitous|дворушний
+ebullient|сповнений ентузіазму
+erudite|ерудований
+fastidious|перебірливий
+fickle|непостійний
+garrulous|балакучий
+gregarious|товариський
+gullible|легковірний
+haughty|зверхній
+impetuous|імпульсивний
+imperturbable|незворушний
+indolent|лінивий
+insolent|нахабний
+irascible|дратівливий
+magnanimous|великодушний
+meek|лагідний
+mercurial|мінливий
+obsequious|догідливий
+obstinate|упертий
+pedantic|педантичний
+petulant|вередливий
+pompous|пихатий
+reticent|мовчазний, стриманий
+sanguine|оптимістичний
+sardonic|сардонічний
+sycophantic|підлабузницький
+taciturn|небагатослівний
+truculent|агресивний
+vindictive|мстивий
+zealous|завзятий
+whimsical|химерний
+# Філософія і мислення
+axiom|аксіома
+dichotomy|дихотомія
+empiricism|емпіризм
+epistemology|епістемологія
+existential|екзистенційний
+ethos|етос
+hedonism|гедонізм
+metaphysical|метафізичний
+nihilism|нігілізм
+ontology|онтологія
+pragmatism|прагматизм
+stoicism|стоїцизм
+tautology|тавтологія
+teleology|телеологія
+utilitarian|утилітарний
+dialectic|діалектика
+syllogism|силогізм
+solipsism|соліпсизм
+determinism|детермінізм
+transcendent|трансцендентний
+zeitgeist|дух часу
+paradigm|парадигма
+quintessence|квінтесенція
+conjecture|здогад, припущення
+corollary|наслідок
+postulate|постулат; постулювати
+cogent|переконливий
+specious|оманливо правдоподібний
+sophistry|софістика
+fallacious|хибний
+tenet|догмат, принцип
+precept|настанова
+esoteric|езотеричний
+abstruse|важкозрозумілий
+recondite|маловідомий, глибокий
+# Мова і риторика
+verbose|багатослівний
+loquacious|балакучий
+laconic|лаконічний
+terse|стислий, різкий
+grandiloquent|пишномовний
+bombastic|бомбастичний
+circumlocution|многослів'я
+equivocate|ухилятися від прямої відповіді
+obfuscate|заплутувати
+prevaricate|викручуватися
+pontificate|повчати зверхньо
+expound|викладати, пояснювати
+extol|вихваляти
+eulogy|хвалебна промова
+diatribe|гнівна промова
+invective|лайка, інвектива
+vernacular|народна мова
+lexicon|лексикон
+idiosyncratic|своєрідний
+pithy|влучний, змістовний
+platitude|банальність
+truism|трюїзм
+hyperbole|гіпербола
+oxymoron|оксиморон
+allegory|алегорія
+epithet|епітет
+malapropism|неправильне вживання слова
+juxtapose|зіставляти
+juxtaposition|зіставлення
+didactic|повчальний
+# Влада і політика
+hegemony|гегемонія
+oligarchy|олігархія
+plutocracy|плутократія
+autocracy|автократія
+despot|деспот
+tyranny|тиранія
+demagogue|демагог
+insurrection|повстання
+sedition|заколот
+subversive|підривний
+incumbent|чинний (посадовець)
+nepotism|непотизм
+cronyism|кумівство
+clandestine|таємний
+espionage|шпигунство
+propaganda|пропаганда
+annexation|анексія
+appeasement|умиротворення
+détente|розрядка
+bellicose|войовничий
+jingoism|ура-патріотизм
+xenophobia|ксенофобія
+schism|розкол
+polarization|поляризація
+filibuster|обструкція
+gerrymandering|маніпуляція виборчими округами
+magnate|магнат
+oligarch|олігарх
+sanctimonious|святенницький
+# Право й офіційна мова
+adjudicate|виносити рішення
+affidavit|письмові свідчення під присягою
+arbitration|арбітраж
+bequeath|заповідати
+codicil|додаток до заповіту
+covenant|угода, завіт
+culpable|винний
+de facto|фактично
+de jure|юридично
+exonerate|звільняти від звинувачення
+extradite|екстрадувати
+indictment|обвинувальний акт
+injunction|судова заборона
+malfeasance|посадовий злочин
+perjury|лжесвідчення
+probate|затвердження заповіту
+promulgate|оприлюднювати
+recuse|заявляти самовідвід
+rescind|скасовувати
+subpoena|повістка до суду
+tort|цивільне правопорушення
+abrogate|скасовувати (закон)
+proviso|застереження
+ultra vires|поза межами повноважень
+pro bono|безкоштовно (про юридичну допомогу)
+# Емоції та стани
+angst|тривога, страх
+anguish|мука
+apathy|апатія
+ardour|запал
+chagrin|прикрість
+despondent|зневірений
+disconsolate|невтішний
+ecstatic|у захваті
+elated|у піднесенні
+ennui|нудьга
+equanimity|незворушність
+euphoria|ейфорія
+forlorn|покинутий, сумний
+indignation|обурення
+lethargy|млявість
+listless|апатичний
+melancholy|меланхолія
+morose|похмурий
+nonchalant|безтурботний
+pensive|замислений
+petrified|скам'янілий від жаху
+placid|спокійний
+rancour|злоба
+reverie|мрійливість
+serenity|безтурботність
+trepidation|трепет, тривога
+vexed|роздратований
+wistful|тужливий
+woebegone|сумний на вигляд
+zeal|завзяття
+consternation|збентеження
+exasperation|роздратування
+schadenfreude|зловтіха
+contentment|задоволеність
+dismay|розгубленість, тривога
+# Дієслова
+abate|вщухати
+abdicate|зрікатися
+abhor|ненавидіти
+acquiesce|мовчки погоджуватися
+admonish|дорікати, застерігати
+allay|вгамовувати
+ameliorate|покращувати
+assuage|заспокоювати
+beguile|зачаровувати, вводити в оману
+belittle|применшувати
+bolster|підкріплювати
+cajole|вмовляти лестощами
+capitulate|капітулювати
+castigate|суворо критикувати
+circumvent|обходити (правила)
+coalesce|об'єднуватися
+commiserate|співчувати
+corroborate|підтверджувати
+debilitate|виснажувати
+decry|засуджувати
+denigrate|чорнити
+disparage|зневажати, применшувати
+disseminate|поширювати
+eschew|уникати
+exacerbate|загострювати
+exculpate|виправдовувати
+exhort|закликати
+expedite|прискорювати
+extricate|виплутувати
+foment|розпалювати
+galvanize|спонукати до дії
+impede|перешкоджати
+implore|благати
+inculcate|прищеплювати
+lambaste|розносити (критикою)
+languish|чахнути, нудитися
+mollify|заспокоювати
+obviate|усувати (потребу)
+ostracize|піддавати остракізму
+palliate|пом'якшувати
+placate|умиротворяти
+proscribe|забороняти
+rebuke|докоряти
+relegate|понижувати, відсувати
+repudiate|відкидати
+reprimand|робити догану
+reverberate|відлунювати
+squander|марнотратити
+stymie|блокувати, заважати
+supplant|витісняти
+truncate|скорочувати
+usurp|узурпувати
+vacillate|вагатися
+vilify|паплюжити
+vindicate|виправдовувати
+wane|слабшати, спадати
+# Книжні іменники
+acumen|кмітливість
+alacrity|жвавість, охочість
+anathema|щось огидне; анафема
+antithesis|антитеза, протилежність
+aplomb|самовпевненість
+cacophony|какофонія
+camaraderie|товариськість
+conundrum|головоломка
+debacle|повний провал
+dearth|брак, нестача
+deluge|потоп; потік
+diaspora|діаспора
+efficacy|дієвість
+enigma|загадка
+epiphany|прозріння
+exodus|масовий відхід
+facade|фасад
+fervour|запал
+fiasco|фіаско
+gravitas|поважність
+hubris|гординя
+idiosyncrasy|особливість, дивацтво
+impasse|глухий кут
+juncture|момент, етап
+largesse|щедрість
+malaise|нездужання; занепад
+milieu|середовище
+minutiae|дрібниці
+panacea|панацея
+paragon|взірець
+penchant|схильність
+plethora|надмір
+proclivity|схильність
+propensity|схильність, нахил
+quagmire|трясовина, скрута
+quandary|скрутне становище
+rapport|взаєморозуміння
+respite|перепочинок
+serendipity|щаслива випадковість
+temerity|зухвалість
+vicissitude|мінливість (долі)
+vestige|залишок, слід
+zenith|зеніт, вершина
+nadir|найнижча точка
+modicum|дещиця
+# Книжні прикметники
+anachronistic|анахронічний
+arcane|таємничий, утаємничений
+assiduous|старанний, наполегливий
+auspicious|сприятливий
+banal|банальний
+byzantine|заплутаний
+convoluted|заплутаний
+cursory|побіжний, поверховий
+deleterious|шкідливий
+egregious|кричущий
+ephemeral|швидкоплинний
+evanescent|минущий
+extraneous|сторонній
+fallible|схильний до помилок
+fortuitous|випадковий
+germane|доречний
+heinous|огидний, жахливий
+immutable|незмінний
+incongruous|недоречний
+indelible|незгладимий
+ineffable|невимовний
+inscrutable|загадковий
+insidious|підступний
+intransigent|непримиренний
+inveterate|затятий
+laudable|похвальний
+lugubrious|сумовитий
+nebulous|туманний
+nefarious|злочинний, підлий
+obdurate|упертий
+onerous|обтяжливий
+opulent|розкішний
+palpable|відчутний
+paltry|мізерний
+perfunctory|формальний, поверховий
+pernicious|згубний
+precarious|хиткий, ризикований
+prescient|далекоглядний
+pristine|первозданний
+quintessential|взірцевий, типовий
+recalcitrant|непокірний
+redolent|що нагадує; запашний
+salubrious|корисний для здоров'я
+spurious|хибний, підроблений
+superfluous|зайвий
+surreptitious|потайний
+tenuous|хиткий, слабкий
+ubiquitous|всюдисущий
+unequivocal|однозначний
+venerable|шановний
+vociferous|галасливий
+perspicacious|проникливий
+# Описи світу
+verdant|зелений, пишний
+arid|посушливий
+torrid|спекотний
+balmy|лагідний (про погоду)
+sylvan|лісовий
+pastoral|пасторальний
+bucolic|сільський, ідилічний
+idyllic|ідилічний
+desolate|безлюдний
+dilapidated|напівзруйнований
+ramshackle|розвалений
+labyrinthine|лабіринтоподібний
+cavernous|величезний (про простір)
+luminous|сяючий
+resplendent|блискучий, пишний
+iridescent|райдужний
+sombre|похмурий
+murky|каламутний
+pungent|їдкий
+fetid|смердючий
+fragrant|ароматний
+cacophonous|какофонічний
+mellifluous|милозвучний
+sonorous|дзвінкий
+tranquil|спокійний
+tumultuous|бурхливий
+undulating|хвилястий
+precipitous|стрімкий, крутий
+myriad|безліч
+panoply|повний набір, пишнота
+vista|перспектива, краєвид
+expanse|простір, широчінь
+eddy|вир
+squall|шквал
+torrent|потік
+crevice|ущелина, тріщина
+# Мораль і суспільство
+altruism|альтруїзм
+avarice|жадібність
+benevolence|доброчинність
+chicanery|крутійство
+complicity|співучасть
+debauchery|розпуста
+decorum|пристойність
+depravity|розбещеність
+duplicity|дворушність
+egalitarian|егалітарний
+hypocrisy|лицемірство
+iniquity|несправедливість, гріх
+magnanimity|великодушність
+malevolence|зловмисність
+mendacity|брехливість
+munificence|щедрість
+opprobrium|ганьба
+parsimony|скупість
+philistine|обиватель
+probity|чесність
+rectitude|доброчесність
+sanctimony|святенництво
+turpitude|ницість
+venality|продажність
+veracity|правдивість
+virtue|чеснота
+vice|вада, порок
+pariah|ізгой
+sycophant|підлабузник
+# Ідіоми
+a Pyrrhic victory|піррова перемога
+an Achilles' heel|ахіллесова п'ята
+a red herring|хибний слід
+a moot point|спірне питання
+a double-edged sword|палиця з двома кінцями
+the elephant in the room|очевидна проблема, про яку мовчать
+open a can of worms|розворушити осине гніздо
+throw down the gauntlet|кинути виклик
+rest on one's laurels|спочивати на лаврах
+cross the Rubicon|перейти Рубікон
+a wolf in sheep's clothing|вовк в овечій шкурі
+the sword of Damocles|дамоклів меч
+bury the hatchet|закопати сокиру війни
+add insult to injury|сипати сіль на рану
+by the same token|так само, з тієї ж причини
+draw a blank|нічого не добитися
+fly in the face of|суперечити
+have an axe to grind|мати власний інтерес
+in the same boat|в одному човні
+leave no stone unturned|перевернути все догори дном
+let sleeping dogs lie|не будити лихо
+not cut out for|не створений для
+on tenterhooks|як на голках
+put the cart before the horse|ставити воза попереду коня
+read between the lines|читати між рядками
+steal someone's thunder|перехопити чужу славу
+take the bull by the horns|взяти бика за роги
+the writing on the wall|лихе передвістя
+turn a blind eye|заплющувати очі на
+a storm in a teacup|буря в склянці води
+# Латинізми та запозичення
+ad hoc|для конкретного випадку
+bona fide|справжній, сумлінний
+carte blanche|карт-бланш
+caveat emptor|ризик покупця
+déjà vu|дежавю
+faux pas|нетактовність
+in lieu of|замість
+modus operandi|спосіб дії
+non sequitur|нелогічний висновок
+per se|як такий
+persona non grata|небажана особа
+quid pro quo|послуга за послугу
+raison d'être|сенс існування
+status quo|статус-кво
+tour de force|видатне досягнення
+vice versa|навпаки
+vis-à-vis|щодо, стосовно
+au fait|обізнаний
+cause célèbre|гучна справа
+fait accompli|доконаний факт
+joie de vivre|радість життя
+laissez-faire|невтручання
+nouveau riche|нувориш
+coup d'état|державний переворот
+ad infinitum|до безкінечності
+# Прислівники
+ostensibly|нібито
+inexorably|невблаганно
+irrevocably|безповоротно
+assiduously|старанно
+categorically|категорично
+fortuitously|випадково, на щастя
+incessantly|безперестанку
+indubitably|безсумнівно
+inordinately|надмірно
+perfunctorily|абияк, формально
+surreptitiously|потай
+vehemently|палко, рішуче
+unwittingly|мимоволі
+erstwhile|колишній; колись
+heretofore|досі
+notwithstanding|незважаючи на
+henceforth|відтепер
+forthwith|негайно
+inasmuch as|оскільки

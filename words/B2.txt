@@ -1,0 +1,517 @@
+# Бізнес
+enterprise|підприємство
+corporation|корпорація
+firm|фірма; твердий
+startup|стартап
+entrepreneur|підприємець
+shareholder|акціонер
+stock|акції; запас
+revenue|виручка, дохід
+turnover|оборот
+expenditure|витрати
+asset|актив
+merger|злиття
+acquisition|придбання, поглинання
+competitor|конкурент
+competitive|конкурентний
+market share|частка ринку
+strategy|стратегія
+marketing|маркетинг
+advertising|рекламування
+campaign|кампанія
+launch|запускати; запуск
+demand|попит; вимагати
+negotiate|вести переговори
+negotiation|переговори
+deal|угода; мати справу
+agreement|угода, згода
+proposal|пропозиція
+estimate|оцінка; оцінювати
+forecast|прогноз
+target|ціль
+outcome|результат, наслідок
+efficiency|ефективність
+productivity|продуктивність
+recruit|наймати, набирати
+redundancy|скорочення (штату)
+workforce|робоча сила
+headquarters|штаб-квартира
+branch|філія; гілка
+invoice|рахунок-фактура
+bankrupt|банкрут
+commercial|комерційний
+# Політика та суспільство
+government|уряд
+parliament|парламент
+election|вибори
+vote|голосувати; голос
+policy|політика (курс)
+politician|політик
+political|політичний
+democracy|демократія
+democratic|демократичний
+authority|влада, повноваження
+minister|міністр
+president|президент
+reform|реформа
+legislation|законодавство
+rights|права
+human rights|права людини
+equality|рівність
+inequality|нерівність
+discrimination|дискримінація
+protest|протест
+demonstration|демонстрація
+immigration|імміграція
+immigrant|іммігрант
+refugee|біженець
+unemployment|безробіття
+welfare|добробут; соціальна допомога
+crisis|криза
+conflict|конфлікт
+treaty|договір (міжнародний)
+sanction|санкція
+ally|союзник
+enemy|ворог
+independence|незалежність
+sovereignty|суверенітет
+corruption|корупція
+bureaucracy|бюрократія
+public opinion|громадська думка
+# Наука та дослідження
+hypothesis|гіпотеза
+analysis|аналіз
+analyse|аналізувати
+conclusion|висновок
+evidence|докази
+findings|результати (дослідження)
+survey|опитування
+sample|зразок, вибірка
+statistics|статистика
+significant|значущий
+factor|чинник
+variable|змінна
+phenomenon|явище
+observe|спостерігати
+observation|спостереження
+approach|підхід
+assess|оцінювати
+assessment|оцінювання
+determine|визначати
+identify|ідентифікувати, визначати
+indicate|вказувати
+demonstrate|демонструвати
+confirm|підтверджувати
+reveal|виявляти, розкривати
+breakthrough|прорив
+innovation|інновація
+genetic|генетичний
+molecule|молекула
+evolution|еволюція
+universe|всесвіт
+gravity|гравітація
+accurate|точний
+precise|точний, чіткий
+# Медицина та психологія
+diagnosis|діагноз
+diagnose|діагностувати
+therapy|терапія
+therapist|психотерапевт
+psychologist|психолог
+mental health|психічне здоров'я
+disorder|розлад
+chronic|хронічний
+side effect|побічний ефект
+vaccine|вакцина
+immune|імунний
+recovery|одужання
+heal|загоювати(ся)
+wound|рана
+bleed|кровоточити
+consciousness|свідомість
+unconscious|непритомний
+disability|інвалідність
+disabled|з інвалідністю
+obesity|ожиріння
+insomnia|безсоння
+fatigue|втома
+contagious|заразний
+epidemic|епідемія
+pandemic|пандемія
+outbreak|спалах (хвороби)
+medication|медикаменти
+dose|доза
+well-being|добробут, благополуччя
+self-esteem|самооцінка
+motivation|мотивація
+cope|впоратися
+overcome|долати
+trauma|травма (психологічна)
+# Мистецтво та культура
+masterpiece|шедевр
+artwork|твір мистецтва
+sculpture|скульптура
+portrait|портрет
+novel|роман
+novelist|романіст
+poetry|поезія
+poem|вірш
+plot|сюжет
+narrator|оповідач
+genre|жанр
+fiction|художня література
+non-fiction|документальна література
+biography|біографія
+critic|критик
+criticism|критика
+script|сценарій
+soundtrack|саундтрек
+premiere|прем'єра
+rehearsal|репетиція
+orchestra|оркестр
+composer|композитор
+lyrics|текст пісні
+choir|хор
+exhibit|експонат; виставляти
+creative|творчий
+creativity|креативність
+inspiration|натхнення
+inspire|надихати
+abstract|абстрактний
+contemporary|сучасний
+classical|класичний
+aesthetic|естетичний
+# Екологія
+sustainable|сталий
+sustainability|сталий розвиток
+emission|викид
+deforestation|вирубка лісів
+biodiversity|біорізноманіття
+ecosystem|екосистема
+conservation|збереження, охорона
+contamination|забруднення
+toxic|токсичний
+fossil fuels|викопне паливо
+landfill|звалище
+consumption|споживання
+footprint|слід
+carbon footprint|вуглецевий слід
+ozone layer|озоновий шар
+melt|танути
+shortage|нестача
+scarce|дефіцитний
+exploit|експлуатувати
+environmentally friendly|екологічно безпечний
+alternative|альтернативний; альтернатива
+preserve|зберігати, охороняти
+threat|загроза
+threaten|загрожувати
+# Право та етика
+justice|справедливість; правосуддя
+fair|справедливий
+unfair|несправедливий
+ethical|етичний
+moral|моральний
+principle|принцип
+regulation|регулювання, норма
+obligation|обов'язок
+permission|дозвіл
+prohibit|забороняти
+ban|заборона; забороняти
+violate|порушувати
+violation|порушення
+offence|правопорушення; образа
+prison sentence|тюремний строк
+trial|судовий процес
+jury|присяжні
+verdict|вердикт
+convict|засуджувати
+accuse|звинувачувати
+defend|захищати
+defence|захист
+claim|стверджувати; претензія
+bias|упередження
+prejudice|упередження, забобон
+consent|згода
+# Характер і поведінка
+ambitious|амбітний
+arrogant|зарозумілий
+assertive|наполегливий, впевнений
+cautious|обережний
+considerate|уважний до інших
+decisive|рішучий
+determined|сповнений рішучості
+easy-going|легкий у спілкуванні
+flexible|гнучкий
+genuine|щирий, справжній
+humble|скромний
+impatient|нетерплячий
+impulsive|імпульсивний
+loyal|вірний, відданий
+mature|зрілий
+modest|скромний
+naive|наївний
+outgoing|комунікабельний
+reserved|стриманий
+sensible|розсудливий
+sincere|щирий
+stubborn|упертий
+thoughtful|дбайливий, вдумливий
+tolerant|толерантний
+trustworthy|вартий довіри
+vain|марнославний
+witty|дотепний
+moody|з мінливим настроєм
+bossy|владний
+cheeky|зухвалий
+compassionate|співчутливий
+courageous|відважний
+reckless|безрозсудний
+selfless|безкорисливий
+# Аргументація та дискусія
+emphasize|наголошувати
+highlight|підкреслювати
+point out|вказувати
+illustrate|ілюструвати
+justify|обґрунтовувати
+convince|переконувати
+persuade|умовляти
+contradict|суперечити
+assume|припускати
+acknowledge|визнавати
+concede|визнавати (неохоче)
+object|заперечувати; об'єкт
+debate|дебати; обговорювати
+controversy|суперечка, полеміка
+controversial|суперечливий
+perspective|перспектива, погляд
+viewpoint|погляд
+counterargument|контраргумент
+consensus|консенсус
+compromise|компроміс
+valid|обґрунтований, чинний
+logical|логічний
+relevant|доречний, актуальний
+irrelevant|недоречний
+convincing|переконливий
+assumption|припущення
+statement|твердження
+conclude|робити висновок
+# Дієслова
+abandon|покидати, відмовлятися
+accomplish|виконувати, досягати
+adapt|пристосовуватися
+adjust|налаштовувати, пристосовуватися
+anticipate|передбачати
+appoint|призначати
+attain|досягати
+cease|припиняти
+clarify|уточнювати
+collapse|руйнуватися; крах
+commit|вчиняти; зобов'язуватися
+compensate|компенсувати
+comply|дотримуватися
+conduct|проводити (дослідження)
+consult|консультуватися
+contribute|робити внесок
+convert|перетворювати
+cooperate|співпрацювати
+deny|заперечувати
+deprive|позбавляти
+detect|виявляти
+distinguish|розрізняти
+dominate|домінувати
+eliminate|усувати
+emerge|з'являтися, виникати
+enable|давати змогу
+encounter|стикатися
+enhance|посилювати, покращувати
+ensure|забезпечувати
+establish|засновувати, встановлювати
+exaggerate|перебільшувати
+expand|розширювати
+hesitate|вагатися
+implement|впроваджувати
+imply|натякати, означати
+impose|нав'язувати
+interpret|тлумачити
+maintain|підтримувати
+modify|змінювати
+neglect|нехтувати
+obtain|отримувати
+occupy|займати
+oppose|протистояти
+participate|брати участь
+pursue|прагнути, переслідувати
+resolve|вирішувати (проблему)
+restore|відновлювати
+retain|зберігати, утримувати
+seek|шукати
+transform|перетворювати
+undergo|зазнавати, проходити
+withdraw|відкликати; знімати (гроші)
+# Прикметники
+adequate|належний, достатній
+apparent|очевидний
+appropriate|доречний
+considerable|значний
+consistent|послідовний
+crucial|вирішальний
+desperate|відчайдушний
+distinct|чіткий, відмінний
+efficient|ефективний
+essential|суттєвий
+evident|очевидний
+excessive|надмірний
+feasible|здійсненний
+fierce|запеклий
+fundamental|фундаментальний
+inevitable|неминучий
+inadequate|неналежний
+initial|початковий
+intense|інтенсивний
+minor|незначний
+major|головний, значний
+mutual|взаємний
+notable|помітний
+obvious|очевидний
+overall|загальний
+potential|потенційний
+previous|попередній
+reluctant|неохочий
+remarkable|видатний
+severe|суворий, тяжкий
+sufficient|достатній
+superior|вищий, кращий
+thorough|ретельний
+tremendous|величезний
+vague|розпливчастий
+vital|життєво важливий
+widespread|поширений
+worthwhile|вартий зусиль
+prominent|видатний, помітний
+# Абстрактні іменники
+aspect|аспект
+capacity|ємність, здатність
+circumstance|обставина
+consequence|наслідок
+commitment|зобов'язання
+concept|концепція
+context|контекст
+criteria|критерії
+dilemma|дилема
+element|елемент
+emphasis|наголос
+extent|ступінь, міра
+framework|структура, рамки
+guideline|настанова
+implication|наслідок, підтекст
+initiative|ініціатива
+insight|розуміння, проникливість
+obstacle|перешкода
+priority|пріоритет
+proportion|пропорція
+range|діапазон
+scope|обсяг, сфера
+sequence|послідовність
+setback|невдача
+tendency|тенденція
+trend|тренд
+uncertainty|невизначеність
+burden|тягар
+incentive|стимул
+attitude|ставлення
+# Фразові дієслова
+bring up|виховувати; піднімати (тему)
+carry out|виконувати
+come up with|вигадувати
+cut down on|скорочувати
+figure out|з'ясовувати
+get over|оговтатися
+give up|здаватися, кидати
+go through|переживати, проходити
+keep up with|встигати за
+look forward to|з нетерпінням чекати
+look into|розглядати, досліджувати
+make up|вигадувати; миритися
+put off|відкладати
+put up with|терпіти
+run out of|закінчуватися (запаси)
+set up|засновувати
+take over|переймати контроль
+turn down|відхиляти
+work out|тренуватися; з'ясовувати
+call off|скасовувати
+back up|підтримувати; робити резервну копію
+break down|ламатися
+bring about|спричиняти
+catch up|наздоганяти
+come across|натрапляти
+fall apart|розвалюватися
+get across|доносити (думку)
+hold on|зачекати, триматися
+let down|підводити
+look up to|захоплюватися кимось
+make out|розібрати, розгледіти
+pass away|померти
+show off|хизуватися
+stand out|вирізнятися
+take up|почати займатися
+turn out|виявитися
+wear out|зношувати(ся)
+sort out|владнати
+# Прислівники
+accordingly|відповідно
+approximately|приблизно
+consequently|отже, внаслідок
+considerably|значно
+deliberately|навмисно
+essentially|по суті
+furthermore|крім того
+gradually|поступово
+hence|отже, звідси
+increasingly|дедалі більше
+merely|лише
+nevertheless|проте
+nonetheless|тим не менш
+presumably|імовірно
+relatively|відносно
+simultaneously|одночасно
+subsequently|згодом
+thereby|тим самим
+whereas|тоді як
+virtually|фактично, майже
+# Медіа та технології
+coverage|висвітлення
+censorship|цензура
+mainstream|мейнстрим, основна течія
+tabloid|таблоїд
+misleading|оманливий
+misinformation|дезінформація
+fake news|фейкові новини
+privacy|приватність
+surveillance|стеження
+cyberattack|кібератака
+hacker|хакер
+database|база даних
+storage|сховище, зберігання
+cloud computing|хмарні обчислення
+streaming|стримінг
+subscription|підписка
+notification|сповіщення
+browser|браузер
+feedback|зворотний зв'язок
+troll|троль
+engagement|залученість
+target audience|цільова аудиторія
+sponsor|спонсор
+press release|прес-реліз
+editorial|редакційна стаття
+correspondent|кореспондент
+breaking news|термінові новини
+gadget|гаджет
+user-friendly|зручний у користуванні
+outdated|застарілий
+upgrade|оновлювати; модернізація
+malfunction|несправність
+access|доступ; отримувати доступ
